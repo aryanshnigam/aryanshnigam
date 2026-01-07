@@ -48,9 +48,11 @@ I’m an enthusiastic learner passionate about **Artificial Intelligence and Mac
 ---
 
 ## 🎵 Hobbies & Interests
-- Music (listening, exploring different genres, and creative expression)
+- Music (singing,listening, exploring different genres, and creative expression)
+- E-Sports Player
 - Learning new technologies
 - Problem-solving and logical thinking
+  
 
 ---
 
