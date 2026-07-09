@@ -20,7 +20,7 @@ I’m an enthusiastic learner passionate about **Artificial Intelligence and Mac
 **Programming Languages**
 - Python
 - C++
-- JavaScript (basic)
+
 
 **AI / ML**
 - Machine Learning fundamentals
